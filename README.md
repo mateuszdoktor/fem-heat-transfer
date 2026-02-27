@@ -52,7 +52,7 @@ Developed as a semester project for the _Finite Element Method_ course at AGH Un
 
 ![Mesh with BC Markers](docs/screenshots/mesh_overlay.png)
 
-<sub>Mesh wireframe with boundary condition markers — 🟦 cyan circles: Robin, 🟪 magenta squares: Dirichlet, 🟧 orange triangles: Neumann.</sub>
+<sub>Mesh wireframe with boundary condition markers — 🟦 cyan circles: Robin (convection), 🟪 magenta squares: Dirichlet (fixed temperature).</sub>
 
 ## Mathematical Formulation
 
